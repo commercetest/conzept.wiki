@@ -6,3 +6,4 @@ Dell Workstation is a Precision Tower 7910 with a single Xeon CPU and 128GB RAM.
 
 Install Docker
 - Docker was installed by following the steps in https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository
+- Complete the post-installation steps so I don't need to prefix Docker commands with `sudo`
